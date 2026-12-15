@@ -45,11 +45,11 @@ Host Inventory & Utilization
 
 ## 📸 Dashboard Screenshots
 
-### 1. Infrastructure Monitoring Overview
-![MaaS Dashboard Overview](assets/screenshots/dashboard-overview.png)
+### 1. Resource Utilization – Pie Charts
+![MaaS Dashboard Overview](assets/screenshots/pie-chart.png)
 
 ### 2. Resource Utilization
-![CPU and Memory Monitoring](assets/screenshots/resource-utilization.png)
+![CPU and Memory Monitoring](assets/screenshots/configuration.png)
 
 ### 3. Host Inventory & Monitoring
 ![Host Inventory](assets/screenshots/host-inventory.png)
